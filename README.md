@@ -234,15 +234,6 @@ androidx.navigation:navigation-compose:2.7.6
 androidx.compose.material:material-icons-extended:1.5.4
 ```
 
----
-
-## 👨‍💻 Developer
-
-**Nama**: Muhayat  
-**Role**: Mobile Programming Lecturer  
-**Institution**: Antasari University
-
----
 
 ## 📄 License
 
